@@ -1,0 +1,2 @@
+This project is a simple tracker for exercises. It lets you record the type of exercise and then either the number of reps or the duration of the exercise.
+The completed exercises can be viewed as a list or a graph.
