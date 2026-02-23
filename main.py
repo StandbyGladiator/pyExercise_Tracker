@@ -14,6 +14,19 @@ def main_menu():
     print("4.   View Workouts")
     print("5.   Exit\n")
 
+def add_workout():
+    print("What exercise did you do?")
+    i = 1
+    exercise_list = exercises.keys()
+    for exercise in exercise_list:
+        print(f"{i}.   {exercise}")
+        i += 1
+    exercise_done =list(exercise_list)[int(input())-1]
+
+    
+
+    print(f"User completed {exercise_done}")
+
 
 while(True):
     main_menu()
@@ -25,7 +38,7 @@ while(True):
         case 2:
             pass
         case 3:
-            pass
+            add_workout()
         case 4:
             pass
         case 5:
